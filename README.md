@@ -7,6 +7,8 @@ Public URL: <https://blog.zezelj.org>
 
 ## Published content
 
+- [Your dashboards are green. Can you find one failed request?](https://blog.zezelj.org/posts/your-dashboards-are-green-can-you-find-one-failed-request/) — a verified OIB v1.5.0 trace/log correlation exercise, negative control, actual screenshots and downloadable reproduction
+
 - [My Coding Agent Has a Leash. Now It Leaves Receipts.](https://blog.zezelj.org/posts/my-coding-agent-now-leaves-receipts/) — HIB streaming pseudonymisation and decision logs, SIB's agent monitoring, and explicit tested-versus-deployed boundaries
 
 - [The Lab](https://blog.zezelj.org/lab/) — public-safe architecture and operating model
