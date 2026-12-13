@@ -2,7 +2,7 @@
 title: "I Made My Default Browser Ask a Better Question"
 description: "Browser Picker routes links to a browser and profile by rule, or asks under the cursor. One config for macOS and Linux; no magic, no telemetry."
 date: 2026-12-13T09:43:00+01:00
-draft: true
+draft: false
 categories: ["Build Notes"]
 tags: ["Browser Picker", "macOS", "Linux", "Swift", "Privacy", "Open Source"]
 ---
