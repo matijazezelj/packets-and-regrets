@@ -7,6 +7,7 @@ Public URL: <https://blog.zezelj.org>
 
 ## Published content
 
+- [I Asked Five Weather Forecasts. Two of Them Were the Same Guy.](https://blog.zezelj.org/posts/five-weather-forecasts-two-were-the-same-guy/) — what a one-day multi-source weather page got wrong: shared models, rain timestamps, broken sensors, fog vs stations, expired warnings, and an unreviewed deploy
 - [I Made My Default Browser Ask a Better Question](https://blog.zezelj.org/posts/i-made-my-default-browser-ask-a-better-question/) — Browser Picker's profile routing, failure handling, macOS/Linux differences, and honestly scoped release checks
 - [Your dashboards are green. Can you find one failed request?](https://blog.zezelj.org/posts/your-dashboards-are-green-can-you-find-one-failed-request/) — a verified OIB v1.5.0 trace/log correlation exercise, negative control, actual screenshots and downloadable reproduction
 

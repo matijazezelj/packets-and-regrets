@@ -1,8 +1,8 @@
 ---
 title: "I Asked Five Weather Forecasts. Two of Them Were the Same Guy."
 description: "A one-day weather page taught me that five sources aren't five opinions, zero humidity means a broken sensor, and fog forecasts miss towns."
-date: 2026-12-18T15:52:00+01:00
-draft: true
+date: 2026-12-19T13:29:00+01:00
+draft: false
 categories: ["Build Notes"]
 tags: ["Weather", "Python", "Forecasting", "Monitoring", "Homelab", "Data Quality"]
 ---
